@@ -2,4 +2,3 @@ pandas
 ipykernel
 numpy
 matplotlib
-scikit-learn
